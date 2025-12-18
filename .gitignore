@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.nbc
+*.nbi
+tree_packer
+submission.csv
